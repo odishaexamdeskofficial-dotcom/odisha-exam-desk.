@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Odisha Exam Desk helps aspirants prepare for Odisha government exams with Odisha GK, mock tests, current affairs, practice questions and exam updates.">
+<meta name="theme-color" content="#123b32">
+<title>Odisha Exam Desk | Odisha Government Exam Preparation</title>
+
+<style>
+:root{
+  --green:#123b32;
+  --green2:#205c4c;
+  --gold:#e6c76a;
+  --cream:#f7f5ed;
+  --white:#ffffff;
+  --text:#202b27;
+  --muted:#68736e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#f7f8f6;
+  line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+header{
+  background:var(--green);
+  color:white;
+  padding:15px 5%;
+  position:sticky;
+  top:0;
+  z-index:20;
+  box-shadow:0 3px 12px #0002;
+}
+.nav{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.logo{
+  font-size:21px;
+  font-weight:900;
+  color:var(--gold);
+}
+.logo small{
+  display:block;
+  font-size:10px;
+  letter-spacing:2px;
+  color:white;
+}
+.links{
+  display:flex;
+  gap:18px;
+  align-items:center;
+  font-size:14px;
+}
+.links a:hover{color:var(--gold)}
+.menu{
+  display:none;
+  border:1px solid #ffffff55;
+  color:white;
+  background:transparent;
+  padding:8px 12px;
+  border-radius:8px;
+}
+.hero{
+  background:linear-gradient(135deg,#123b32,#205c4c);
+  color:white;
+  padding:65px 6% 55px;
+}
+.hero-inner{
+  max-width:1100px;
+  margin:auto;
+}
+.tag{
+  color:var(--gold);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.hero h1{
+  font-size:clamp(32px,6vw,56px);
+  line-height:1.15;
+  margin:15px 0;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+  max-width:650px;
+  color:#e5eee9;
+  font-size:17px;
+}
+.btn{
+  display:inline-block;
+  padding:13px 20px;
+  border-radius:10px;
+  font-weight:bold;
+  margin:8px 8px 0 0;
+  border:none;
+}
+.btn-gold{
+  background:var(--gold);
+  color:var(--green);
+}
+.btn-outline{
+  border:1px solid white;
+  color:white;
+  background:transparent;
+}
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 5%;
+}
+.section-title{
+  font-size:28px;
+  margin:0 0 8px;
+  color:var(--green);
+}
+.sub{
+  color:var(--muted);
+  margin-bottom:25px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.card{
+  background:white;
+  border:1px solid #e6e9e5;
+  border-radius:16px;
+  padding:22px;
+  box-shadow:0 5px 16px #00000005;
+}
+.card h3{margin:8px 0;color:var(--green)}
+.card p{color:var(--muted);font-size:14px}
+.icon{
+  font-size:28px;
+}
+.card-link{
+  display:inline-block;
+  margin-top:10px;
+  color:var(--green2);
+  font-weight:bold;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:30px;
+}
+.stat{
+  padding:18px;
+  border:1px solid #ffffff30;
+  border-radius:14px;
+  background:#ffffff0d;
+}
+.stat strong{
+  display:block;
+  font-size:20px;
+  color:var(--gold);
+}
+.stat span{font-size:13px;color:#e5eee9}
+.light{background:var(--cream)}
+.testbox{
+  background:white;
+  border-radius:18px;
+  padding:24px;
+  border:1px solid #e4e8e3;
+}
+.option{
+  display:block;
+  padding:12px;
+  border:1px solid #dfe5df;
+  border-radius:10px;
+  margin:10px 0;
+  cursor:pointer;
+}
+.option:hover{background:#f2f7f3}
+.option input{margin-right:10px}
+#result{
+  margin-top:15px;
+  font-weight:bold;
+  color:var(--green);
+}
+.notice{
+  border-left:4px solid var(--gold);
+  background:white;
+  padding:15px;
+  border-radius:8px;
+  margin:15px 0;
+}
+footer{
+  background:var(--green);
+  color:white;
+  padding:35px 5%;
+}
+.footer-inner{
+  max-width:1100px;
+  margin:auto;
+}
+footer p{color:#d9e4de}
+footer a{color:var(--gold)}
+footer .footerlinks{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  margin:15px 0;
+}
+@media(max-width:750px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .links{
+    display:none;
+    position:absolute;
+    left:0;
+    right:0;
+    top:62px;
+    background:var(--green);
+    padding:20px;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .links.show{display:flex}
+  .menu{display:block}
+}
+@media(max-width:500px){
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .hero{padding:45px 6%}
+  .container{padding:32px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#home">
+      ODISHA EXAM DESK
+      <small>LEARN • PRACTICE • REVISE</small>
+    </a>
+    <button class="menu" onclick="toggleMenu()">☰ MENU</button>
+    <nav class="links" id="navlinks">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#practice" onclick="closeMenu()">Practice</a>
+      <a href="#subjects" onclick="closeMenu()">Subjects</a>
+      <a href="#updates" onclick="closeMenu()">Updates</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="tag">YOUR ODISHA EXAM PREPARATION HUB</div>
+    <h1>Prepare Smarter.<br><span>Achieve Your Goal.</span></h1>
+    <p>
+      Prepare for Odisha competitive exams with practice questions,
+      Odisha GK, mock tests, current affairs and study resources.
+    </p>
+    <a href="#practice" class="btn btn-gold">START PRACTICE →</a>
+    <a href="#subjects" class="btn btn-outline">EXPLORE SUBJECTS</a>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>Odisha GK</strong>
+        <span>Learn important facts</span>
+      </div>
+      <div class="stat">
+        <strong>Practice</strong>
+        <span>Test your preparation</span>
+      </div>
+      <div class="stat">
+        <strong>Revision</strong>
+        <span>Improve every day</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="subjects">
+  <h2 class="section-title">Explore Study Subjects</h2>
+  <p class="sub">Build your preparation subject by subject.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🏛️</div>
+      <h3>Odisha GK</h3>
+      <p>Study Odisha history, geography, culture, polity and important facts.</p>
+      <a class="card-link" href="#practice">Start learning →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>General Knowledge</h3>
+      <p>Important Indian history, geography, polity and general knowledge.</p>
+      <a class="card-link" href="#practice">Practice now →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧮</div>
+      <h3>Mathematics</h3>
+      <p>Practice arithmetic, percentages, averages, ratios and more.</p>
+      <a class="card-link" href="#practice">Practice now →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Reasoning</h3>
+      <p>Improve your logical reasoning and problem-solving skills.</p>
+      <a class="card-link" href="#practice">Practice now →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>Computer</h3>
+      <p>Learn computer fundamentals, software, hardware and technology.</p>
+      <a class="card-link" href="#practice">Practice now →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📖</div>
+      <h3>English</h3>
+      <p>Practice grammar, vocabulary, comprehension and usage.</p>
+      <a class="card-link" href="#practice">Practice now →</a>
+    </div>
+  </div>
+</section>
+
+<section class="container light" id="practice">
+  <h2 class="section-title">Free Practice Corner</h2>
+  <p class="sub">Try a sample question and check your answer instantly.</p>
+
+  <div class="testbox">
+    <h3>Sample Odisha GK Quiz</h3>
+    <p><strong>Which river is known as the lifeline of Odisha?</strong></p>
+
+    <label class="option">
+      <input type="radio" name="answer" value="a"> Brahmani
+    </label>
+    <label class="option">
+      <input type="radio" name="answer" value="b"> Mahanadi
+    </label>
+    <label class="option">
+      <input type="radio" name="answer" value="c"> Baitarani
+    </label>
+    <label class="option">
+      <input type="radio" name="answer" value="d"> Subarnarekha
+    </label>
+
+    <button class="btn btn-gold" onclick="checkAnswer()">SUBMIT ANSWER</button>
+    <div id="result"></div>
+  </div>
+
+  <div class="notice">
+    <strong>More mock tests coming soon!</strong>
+    <p>
+      We are building practice sets for Odisha Police, SI, OSSC,
+      OSSSC, OPSC and other competitive exams.
+    </p>
+  </div>
+</section>
+
+<section class="container" id="updates">
+  <h2 class="section-title">Exam Updates & Study Resources</h2>
+  <p class="sub">Important sections for your exam preparation.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">📢</div>
+      <h3>Recruitment Updates</h3>
+      <p>Find recruitment announcements, exam dates and official notices.</p>
+      <a class="card-link" href="https://www.osssc.gov.in/">OSSSC Official Website →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📰</div>
+      <h3>Current Affairs</h3>
+      <p>Revise important national, international and Odisha events.</p>
+      <a class="card-link" href="#practice">Explore preparation →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📚</div>
+      <h3>Study Materials</h3>
+      <p>Find revision materials, practice questions and learning resources.</p>
+      <a class="card-link" href="#subjects">Explore subjects →</a>
+    </div>
+  </div>
+</section>
+
+<section class="container light" id="about">
+  <h2 class="section-title">About Odisha Exam Desk</h2>
+  <p>
+    Odisha Exam Desk is an educational platform dedicated to helping
+    aspirants prepare for Odisha competitive and government examinations.
+    Our goal is to make exam preparation easier through practice,
+    revision, useful study resources and educational content.
+  </p>
+
+  <p><strong>Our focus examinations:</strong></p>
+  <p>
+    Odisha SI • Odisha Police • OSSC • OSSSC • OPSC • ASO • RI • AMIN
+    • Other competitive examinations
+  </p>
+
+  <a class="btn btn-gold"
+     href="https://www.instagram.com/odishaexamdeskofficial/">
+     FOLLOW ON INSTAGRAM
+  </a>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="logo">ODISHA EXAM DESK</div>
+    <p>Learn smarter. Practise daily. Revise effectively.</p>
+
+    <div class="footerlinks">
+      <a href="#home">Home</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#practice">Practice</a>
+      <a href="#updates">Updates</a>
+      <a href="#about">About</a>
+    </div>
+
+    <p>Educational content for Odisha competitive exam aspirants.</p>
+    <p>© <span id="year"></span> Odisha Exam Desk. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById('navlinks').classList.toggle('show');
+}
+function closeMenu(){
+  document.getElementById('navlinks').classList.remove('show');
+}
+function checkAnswer(){
+  const selected=document.querySelector('input[name="answer"]:checked');
+  const result=document.getElementById('result');
+  if(!selected){
+    result.textContent="Please select an answer first.";
+    return;
+  }
+  if(selected.value==="b"){
+    result.textContent="Correct! Mahanadi is one of the major rivers of Odisha.";
+  }else{
+    result.textContent="Incorrect. The correct answer is Mahanadi.";
+  }
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
